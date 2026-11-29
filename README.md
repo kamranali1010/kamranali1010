@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github_hero_banner.png" alt="Kamran Ali Khan, React Native and TypeScript Systems and Growth Engineer" width="100%" />
+    <img src="https://github.com/user-attachments/assets/4cf81774-4946-4e18-a322-14cd5debbd5a" alt="Kamran Ali Khan, React Native and TypeScript Systems and Growth Engineer" width="100%" />
 </p>
 
 ### ⚡ Engineering & Growth Architecture
