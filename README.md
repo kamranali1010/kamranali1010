@@ -23,7 +23,7 @@ Independent **Full-Stack Engineer (React Native, TypeScript, Node.js)** and **Te
 
 ### 🛠️ Tech Stack & Tooling
 
-**Mobile & Frontend**  
+**Mobile & Frontend**
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -32,7 +32,7 @@ Independent **Full-Stack Engineer (React Native, TypeScript, Node.js)** and **Te
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**Backend, Data & QA**  
+**Backend, Data & QA**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -40,11 +40,14 @@ Independent **Full-Stack Engineer (React Native, TypeScript, Node.js)** and **Te
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**Attribution, Analytics & Search**  
+**Attribution, Analytics & Search**
 ![Google Tag Manager](https://img.shields.io/badge/Server_GTM_%26_CAPI-246FDB?style=flat-square&logo=googletagmanager&logoColor=white)
 ![Meta Ads](https://img.shields.io/badge/Meta_Pixel_%2B_CAPI-0467DF?style=flat-square&logo=meta&logoColor=white)
 ![Google Analytics](https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
 ![Google Search Console](https://img.shields.io/badge/Search_Console_%26_JSON--LD-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white)
+
+**Verified Certifications**
+- ✅ **[Google Analytics Certification (2026) — Google Skillshop (ID: 202845670)](https://skillshop.credential.net/3b477016-c86f-4751-b1ff-99b7fc7d7a01)**
 
 ---
 
